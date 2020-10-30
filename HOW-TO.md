@@ -9,7 +9,7 @@ Hey this is some code to add a popup on your website. This is best used for site
 If you don't want to see the video and feel like trying it without here you go:
 
 **First:** Go to https://www.staticforms.xyz/ and get your access code. You can do this by following the instructions.
-![](https://drive.google.com/file/d/1FsrS1JPhDl4Uh_V3uJIFVShds1h8zyGD/view)
+![test](https://photos.google.com/album/AF1QipMwyERAQsgVObdfa8o3b3KMuDKYA7M_ROE9BUFE/photo/AF1QipPQ-iY-anonx9_fEAX9U0vn3kH5B7g2x2OijPLC)
 
 **Second:** You have to put the code that is labeled and between your element.
 
